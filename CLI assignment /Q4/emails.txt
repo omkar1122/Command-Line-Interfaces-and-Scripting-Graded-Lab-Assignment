@@ -1,0 +1,6 @@
+user1@gmail.com
+test123@yahoo.com
+invalid@email
+user1@gmail.com
+abc@domain.com
+abc@domain
